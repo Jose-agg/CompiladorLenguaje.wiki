@@ -15,18 +15,11 @@ Este proyecto fue desarrollado por José Antonio García García: [MrKarrter](ht
 - VGen y GVM. Ambas desarrolladas por el profesor de la asignatura para uso didactico: Raúl Izquierdo Castanedo.
 
 ## Indice ##
-1. [Análisis Léxico]()
-2. [Análisis Sintáctico]()
-3. Análisis Semántico]()
-
-    3.1. [Identificación]()
-
-    3.2. [Comprobación de Tipos]()
-
-4. Generación Código.
-
-    4.1. [Gestión de Memoria]()
-
-    4.2. [Selección de Instrucciones]()
+- [Análisis Léxico](https://github.com/MrKarrter/CompiladorLenguaje/wiki/AnalisisLexico).
+- [Análisis Sintáctico](https://github.com/MrKarrter/CompiladorLenguaje/wiki/AnalisisSintactico).
+- [Análisis Semántico: Identificación](https://github.com/MrKarrter/CompiladorLenguaje/wiki/Identificacion).
+- [Análisis Semántico: Comprobación de Tipos](https://github.com/MrKarrter/CompiladorLenguaje/wiki/ComprobacionTipos).
+- [Generación Código: Gestión de Memoria](https://github.com/MrKarrter/CompiladorLenguaje/wiki/GestionMemoria).
+- [Generación Código: Selección de Instrucciones](https://github.com/MrKarrter/CompiladorLenguaje/wiki/SeleccionInstrucciones).
 
 ![FasesTraductor](https://github.com/MrKarrter/CompiladorLenguaje/blob/master/Archivos_Documentacion/Fases%20Traductor.png)
